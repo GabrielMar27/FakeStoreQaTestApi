@@ -1,0 +1,17 @@
+# Environment
+.env
+venv/
+__pycache__/
+.pytest_cache/
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Logs
+*.log
+
+# Docker
+.dockerignore
